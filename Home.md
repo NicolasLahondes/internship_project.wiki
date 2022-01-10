@@ -1,4 +1,5 @@
 # Compass
+![alt text](https://raw.githubusercontent.com/NicolasLahondes/Projet-de-Stage/master/Maquette/Visual/Logo%20Compass/logofinal.png)
 ## What is Compass?
 Compass is a web app that allows anyone to find unknown and original new artists to listen to and new bands to get discovered. 
 
