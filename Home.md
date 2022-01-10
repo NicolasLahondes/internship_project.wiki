@@ -5,6 +5,9 @@ Compass is a web app that allows anyone to find unknown and original new artists
 ## Context
 Hey, I'm Nicolas, junior web developer and passionate about music, especially discovering and sharing new artists. This application is all about that and more i hope in the future. This the first big project i’m working on and i hope you will find interest in my work.
 
+## Versions
+[V1](https://github.com/NicolasLahondes/Projet-de-Stage/wiki/V1)
+
 ## Technologies i want to work with
 * Spotify API
 * Authentification with PHP
